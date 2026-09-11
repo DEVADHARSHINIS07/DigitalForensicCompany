@@ -1,0 +1,6 @@
+{
+  "name": "CyberIntel Solutions",
+  "description": "Enterprise digital forensics, cyber incident response, eDiscovery, and expert witness litigation support with chain-of-custody evidence tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
